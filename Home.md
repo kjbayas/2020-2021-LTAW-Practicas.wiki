@@ -30,6 +30,7 @@ Para este curso voy a utilizar mi ordenador personal
 ## Enlaces
 * Programa [Visual-Studio](https://visualstudio.microsoft.com/es/)
 * Wiki de [obijuan](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki)
+* Escuela de [telecomunicaciones](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
 
 ## Licencias
 ![](https://github.com/kjbayas/2020-2021-LTAW-Practicas/blob/main/P0/copyright.png)
