@@ -21,6 +21,15 @@ Mi nombre es Karol Joseth Bayas Pancho, estudiante de ISAM, en mis tiempos libre
 ## Descripción Técnica
 Para este curso voy a utilizar mi ordenador personal
 > ![](https://github.com/kjbayas/2020-2021-LTAW-Practicas/blob/main/P0/portatil.png)
+
+|     Pantalla    |          IPS DE 15,6 PULGADAS       |
+|-----------------|-------------------------------------|
+|     Gráficos    |    HD Graphics 620 y nVidia 940 MX  |
+|    Procesador   | Intel Core i5 e i7 de 7ª generación |
+|Sistema Operativo|           Windows 10                |
 ## Enlaces
+* Programa [Visual-Studio](https://visualstudio.microsoft.com/es/)
+* Wiki de [obijuan](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki)
 
 ## Licencias
+![](https://github.com/kjbayas/2020-2021-LTAW-Practicas/blob/main/P0/copyright.png)
