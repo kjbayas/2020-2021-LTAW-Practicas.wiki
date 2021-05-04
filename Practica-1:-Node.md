@@ -19,7 +19,7 @@ Añadir el recurso `/ls`, que es una puerta trasera. Al solicitarse este recurso
 ## Práctica
 Bienvenid@ a la practica 1 de Karol, aquí te voy a enseñar como tienes que hacer para poder visualizarla.
 
-1. Vamos a descargarnos el repositorio de la práctica 1 y te encontraras con estos documentos.
+# 1. Vamos a descargarnos el repositorio de la práctica 1 y te encontraras con estos documentos.
 
 Seleccionamos la Carpeta de la P1
 
@@ -35,3 +35,7 @@ Se abrirán la carpeta con todos los documentos necesarios para poder ejecutarla
 * JS
 
 > ![](https://github.com/kjbayas/2020-2021-LTAW-Practicas/blob/main/P1/Practica/Fotos%20para%20wiki/Foto3.PNG)
+
+# 2. Front End.
+
+El front end es la parte del software que interactúa con los usuarios, en este caso, esta compuesta por varios documentos de HTML y varias paginas de estilo CSS.
