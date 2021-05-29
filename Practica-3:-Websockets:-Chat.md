@@ -1,5 +1,5 @@
 # Enunciado
-Hacer una aplicación Web de Chat, en el que múltiples usuarios puedan hablar entre sí a través del Navegador. La aplicación consiste en un programa servidor hecho en node.js, al que se conectan los clientes desde los navegadores. Cada vez que un usuario se conecte al servidor se le enviará un mensaje de bienvenida, que sólo él verá, y aunciará al resto de participantes que se ha conectado alguien nuevo
+Hacer una aplicación Web de Chat, en el que múltiples usuarios puedan hablar entre sí a través del Navegador. La aplicación consiste en un programa servidor hecho en node.js, al que se conectan los clientes desde los navegadores. Cada vez que un usuario se conecte al servidor se le enviará un mensaje de bienvenida, que sólo él verá, y anunciará al resto de participantes que se ha conectado alguien nuevo
 
 Para el intercambio de datos entre los clientes y el servidor se utilizará la biblioteca socket.io. Además, la aplicación web se desarrollará utilizando el paquete express de Node
 
@@ -10,7 +10,7 @@ Cada mensaje enviado por uno de los participantes será visible para el resto. E
   * /hello: El servidor nos devolverá el saludo
   * /date: Nos devolverá la fecha
 
-Cuando el servidor detecta que llega un mensaje que empieza por el carácter '/', lo interpretará como un comando y lo procesará (pero no lo enviará al resto de usuarios del chat). El resto de mensjaes que no sean comandos sí los re-enviará a los participantes del chat
+Cuando el servidor detecta que llega un mensaje que empieza por el carácter '/', lo interpretará como un comando y lo procesará (pero no lo enviará al resto de usuarios del chat). El resto de mensajes que no sean comandos sí los re-enviará a los participantes del chat
 
 Debes hacer una documentación técnica y un manual de usuario, ambos en markdown en la wiki de la práctica P3. Si haces mejoras, índicalas explícitamente en la documentación
 
@@ -211,3 +211,19 @@ io.on('connection', function(socket){
 });
 
 ```
+
+# Manual de Usuario 
+Antes de comenzar a utilizar el chat hay que comprobar que tienes  instalado node en caso contrario lo instalaremos `npm i node` al igual que algunas de sus dependencia `npm i websocket` `npm i socket.io` `npm i express` `npm i color`.
+
+Para poder ejecutarlo utilizaremos el comando `node index.js` en este caso será en la terminal donde se encontrara el servidor.
+
+Para poder ejecutar los diferentes cliente abriremos un navegado y escribiremos en la url `localhost:9000` y nos aparecerá la siguiente pagina para poder empezar a utilizarlo 
+
+Terminal
+![](https://github.com/kjbayas/2020-2021-LTAW-Practicas/blob/main/P3/wiki/terminal1.PNG)
+
+Pagina Web
+![](https://github.com/kjbayas/2020-2021-LTAW-Practicas/blob/main/P3/wiki/cliente.PNG) 
+
+Cada vez 
+
