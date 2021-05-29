@@ -58,5 +58,8 @@ En el back end de nuestra pagina encontraremos la importación de los diferentes
 
 # 4. Manuel para usarlo
 
-  > Para comenzar tendremos descargados los documentos necesarios(como esta explicado en la parte de arriba localizados en la carpeta practica), abrimos una terminal y nos ubicamos en la carpeta de practica, en ella ejecutaremos el comando  `node tienda.js` y en una pagina web en la barra escribimos `localhost:9000` el 9000 corresponde con el puerto que se este ejecutando, y después de esto nos aparecerá nuestra pagina en donde podremos seleccionar diferentes productos 
+  > Para comenzar tendremos descargados los documentos necesarios(como esta explicado en la parte de arriba, localizados en la carpeta practica), abrimos una terminal y nos ubicamos en la carpeta de practica, en ella ejecutaremos el comando  `node tienda.js` y en una pagina web en la barra escribimos `localhost:9000` el 9000 corresponde con el puerto que se este ejecutando, y después de esto nos aparecerá nuestra pagina en donde podremos seleccionar diferentes productos.
+
  ![](https://github.com/kjbayas/2020-2021-LTAW-Practicas/blob/main/P1/Practica/Fotos%20para%20wiki/Pagina%20Principal.PNG)
+
+Esta es nuestra pagina en la cual podremos seleccionar los diferentes productos y a su vez esta tendrá mas productos, de momento no se puede acceder ni a acerca de ni a contacto y en la cesta se enviara una pagina de error ya que estamos trabajando en mejorara la pagina....
