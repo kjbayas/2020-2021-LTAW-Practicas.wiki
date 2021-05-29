@@ -231,8 +231,14 @@ Para poder ejecutar los diferentes cliente abriremos un navegado y escribiremos 
 Terminal
 ![](https://github.com/kjbayas/2020-2021-LTAW-Practicas/blob/main/P3/wiki/terminal1.PNG)
 
-Pagina Web
-![](https://github.com/kjbayas/2020-2021-LTAW-Practicas/blob/main/P3/wiki/cliente.PNG) 
+Pagina Web con un ejemplo
+![](https://github.com/kjbayas/2020-2021-LTAW-Practicas/blob/main/P3/wiki/chatunion.PNG) 
 
-Cada vez 
+Cada vez que se conecte y desconecte un usuario le aparecerá el mensaje a todos los usuarios, pero será un mensaje temporal
+![](https://github.com/kjbayas/2020-2021-LTAW-Practicas/blob/main/P3/wiki/chat.PNG)
+
+# Mejoras
+ * usuario x esta escribiendo .....
+ * usuario con nombre 
+
 
