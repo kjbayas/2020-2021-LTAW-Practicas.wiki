@@ -88,15 +88,24 @@ const socket = io();
 message.addEventListener('keypress', function(){
   socket.emit("typing", username.value);
 });
+
 socket.on("message", (msg)=>{
+
   display.innerHTML += '<p style="color:black">' + msg.username + ": " + msg.message + '</p>';
   actions.innerHTML = "";
 });
-
+socket.on('hello', function(msg){
+  display.innerHTML=`<p><em>${msg} Hello </em></p>`
+});
+socket.on('bienvenida', function(msg){
+  actions.innerHTML=`<p><em>${msg} </em></p>`
+});
 socket.on('typing', function(msg){
   actions.innerHTML=`<p><em>${msg} esta escribiendo....</em></p>`
 });
-
+socket.on('dis', function(msg){
+  actions.innerHTML=`<p><em>${msg} se ha ido un usuario</em></p>`
+});
 socket.on("commands", (msg)=>{
   if (msg.username == username.value) {
     msg.username = "servidor";
@@ -121,7 +130,8 @@ message.onchange = () => {
   }
   //-- Borrar el mensaje actual
   message.value = "";
-} 
+}
+
 ```
 
 
@@ -159,9 +169,8 @@ app.use('/', express.static(__dirname +'/'));
 io.on('connection', function(socket){
   console.log('--> Usuario conectado . Socket id: ' + socket.id);
   users = users + 1;
-
-  //socket.emit('hello', "Bienvenido al Chat, eres el usuario " + users);
-  //socket.broadcast.emit('commands', 'Nuevo usuario se ha unido a la conversación');
+  socket.emit('hello', "Bienvenido al Chat, eres el usuario " + users);
+  socket.broadcast.emit('bienvenida', 'Nuevo usuario se ha unido a la conversación');
   socket.on('typing',(msg)=>{
     socket.broadcast.emit('typing',msg);
   });
@@ -206,7 +215,7 @@ io.on('connection', function(socket){
   socket.on('disconnect', function(){
     users = users - 1;
     console.log('Este Usuario se ha desconectado --> Socket id: ' + socket.id);
-    socket.broadcast.emit('commands', 'Un usuario ha abandonado la conversación');
+    socket.broadcast.emit('dis', 'Un usuario ha abandonado la conversación');
   });
 });
 
