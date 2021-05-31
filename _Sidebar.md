@@ -1,6 +1,5 @@
 * [Pagina Inicio](https://github.com/kjbayas/2020-2021-LTAW-Practicas/wiki)
 * [Práctica 1](https://github.com/kjbayas/2020-2021-LTAW-Practicas/wiki/Practica-1:-Node)
 * [Práctica 2](https://github.com/kjbayas/2020-2021-LTAW-Practicas/tree/main/P2)
-* [Práctica 3](https://github.com/kjbayas/2020-2021-LTAW-Practicas/wiki/Practica-3:-Node)
-* [Práctica 4](https://github.com/kjbayas/2020-2021-LTAW-Practicas/tree/main/P4)
-* [Práctica 5](https://github.com/kjbayas/2020-2021-LTAW-Practicas/tree/main/P5)
+* [Práctica 3](https://github.com/kjbayas/2020-2021-LTAW-Practicas/wiki/Practica-3:)
+* [Práctica 4](https://github.com/kjbayas/2020-2021-LTAW-Practicas/wiki/Practica-4)
