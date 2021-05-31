@@ -48,3 +48,10 @@ Los mensajes de los usuarios aparecerán en el chat y tenemos un test que envía
 ![](https://github.com/kjbayas/2020-2021-LTAW-Practicas/blob/main/P4/wiki/img2.PNG) 
 
 ![](https://github.com/kjbayas/2020-2021-LTAW-Practicas/blob/main/P4/wiki/img3.PNG)
+
+### Mejoras 
+* Empaquetado de la app, para el sistema operativo Windows mediante el comando `npm run dist.`
+* Mostrar más información del sistema: Arquitectura, plataforma y directorio
+
+### Mejoras que no se lograron realizar
+Mostrar la URL de conexión mediante un código QR en la interfaz gráfica.(Esta comentado porque no lo logre realizar)
